@@ -1,0 +1,29 @@
+{
+  "name": "discord-spy-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node --max-old-space-size=4096 --expose-gc dist/index.js",
+    "dashboard": "npm run build && node dist/web-server.js",
+    "web": "ts-node src/web-server.ts",
+    "dev": "cross-env NODE_ENV=development ts-node src/index.ts",
+    "lint": "eslint src/**/*.ts",
+    "format": "prettier --write src/**/*.ts",
+    "clean": "rm -rf dist",
+    "build:clean": "npm run clean && npm run build",
+    "start:prod": "cross-env NODE_ENV=production node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@types/node": "^22.20.7",
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10",
+    "openai": "^7.71.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

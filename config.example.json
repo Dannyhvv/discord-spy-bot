@@ -1,0 +1,14 @@
+{
+  "token": "your-discord-bot-token-here",
+  "apiKey": "",
+  "apiBaseUrl": "https://api.openai.com/v1",
+  "aiModel": "",
+  "commandPrefix": "!",
+  "impersonationChance": 0.2,
+  "cooldownSeconds": 90,
+  "webPort": 3847,
+  "enableLegacyImpersonation": false,
+  "disallowedCommandChannels": [
+    "general"
+  ]
+}

@@ -1,0 +1,12 @@
+/node_modules
+.env
+src/config.json
+dist/
+logs/
+data/
+/models/
+/debug/
+/error/
+/.agents/
+/.aws/
+/.codex/
